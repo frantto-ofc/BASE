@@ -1,0 +1,5873 @@
+{
+ "content": [
+  {
+   "id": "4201f43",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "row",
+    "flex_justify_content": "center",
+    "background_background": "classic",
+    "background_color": "#FFFFFF",
+    "padding": {
+     "unit": "px",
+     "top": "24",
+     "right": "20",
+     "bottom": "24",
+     "left": "20",
+     "isLinked": false
+    },
+    "border_border": "solid",
+    "border_width": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "1",
+     "left": "0",
+     "isLinked": false
+    },
+    "border_color": "#0000001A"
+   },
+   "elements": [
+    {
+     "id": "09e5204",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_justify_content": "space-between",
+      "flex_align_items": "center",
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1320,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "9891d79",
+       "elType": "widget",
+       "settings": {
+        "title": "Medeiros",
+        "header_size": "h3",
+        "title_color": "#2F2F2F",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -1,
+         "sizes": []
+        },
+        "_element_width": "auto"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "674338a",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_gap": {
+         "unit": "px",
+         "size": 38,
+         "column": "38",
+         "row": "38"
+        },
+        "flex_align_items": "center",
+        "_element_width": "auto"
+       },
+       "elements": [
+        {
+         "id": "243da45",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p><a href=\"#projetos\">Projetos</a></p>",
+          "text_color": "#2F2F2F",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "7ae3aa1",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p><a href=\"#contato\">Sobre &amp; Contato</a></p>",
+          "text_color": "#2F2F2F",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "89288e0",
+       "elType": "widget",
+       "settings": {
+        "text": "Contato",
+        "link": {
+         "url": "#contato",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "background_color": "#2F2F2F",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "26",
+         "bottom": "16",
+         "left": "26",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -0.5,
+         "sizes": []
+        },
+        "_element_width": "auto"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "316025a",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "20",
+     "bottom": "120",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#F8F8F8"
+   },
+   "elements": [
+    {
+     "id": "3fa66c6",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "flex_align_items": "flex-start",
+      "flex_gap": {
+       "unit": "px",
+       "size": 30,
+       "column": "30",
+       "row": "30"
+      },
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1000,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "eb82db0",
+       "elType": "widget",
+       "settings": {
+        "title": "Vamos criar algo extraordinário juntos. Algo que marque, converta e venda.",
+        "header_size": "h1",
+        "title_color": "#2F2F2F",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -2,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "74c7b4f",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Cada detalhe conta. Cada pixel tem um propósito. O design certo transforma seu lançamento em uma máquina de resultados.</p>",
+        "text_color": "#2F2F2F80",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_font_weight": "500",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.5,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "fc25522",
+       "elType": "widget",
+       "settings": {
+        "text": "Conheça meu trabalho",
+        "link": {
+         "url": "#projetos",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "background_color": "#82FF1F",
+        "button_text_color": "#2F2F2F",
+        "border_radius": {
+         "unit": "px",
+         "top": "35",
+         "right": "35",
+         "bottom": "35",
+         "left": "35",
+         "isLinked": true
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "26",
+         "bottom": "16",
+         "left": "26",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -0.5,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "80efd52",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "row",
+    "flex_justify_content": "center",
+    "background_background": "classic",
+    "background_color": "#161616",
+    "padding": {
+     "unit": "px",
+     "top": "30",
+     "right": "20",
+     "bottom": "30",
+     "left": "20",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "b18597c",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_wrap": "wrap",
+      "flex_justify_content": "space-between",
+      "flex_align_items": "center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 40,
+       "column": "40",
+       "row": "20"
+      },
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1320,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "be5972d",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_align_items": "center",
+        "flex_gap": {
+         "unit": "px",
+         "size": 8,
+         "column": "8",
+         "row": "8"
+        },
+        "_element_width": "auto"
+       },
+       "elements": [
+        {
+         "id": "3a10adb",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p><span style='color:#82FF1F'>5+</span> /</p>",
+          "text_color": "#82FF1F",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "f8a82d8",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>anos de experiência</p>",
+          "text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "c031f68",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_align_items": "center",
+        "flex_gap": {
+         "unit": "px",
+         "size": 8,
+         "column": "8",
+         "row": "8"
+        },
+        "_element_width": "auto"
+       },
+       "elements": [
+        {
+         "id": "45dcab8",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p><span style='color:#82FF1F'>>98%</span> /</p>",
+          "text_color": "#82FF1F",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "0174489",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>avaliações positivas</p>",
+          "text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "bf048bf",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_align_items": "center",
+        "flex_gap": {
+         "unit": "px",
+         "size": 8,
+         "column": "8",
+         "row": "8"
+        },
+        "_element_width": "auto"
+       },
+       "elements": [
+        {
+         "id": "4106a15",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p><span style='color:#82FF1F'>130</span> /</p>",
+          "text_color": "#82FF1F",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "58700e2",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>clientes satisfeitos</p>",
+          "text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "8da5b34",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_align_items": "center",
+        "flex_gap": {
+         "unit": "px",
+         "size": 8,
+         "column": "8",
+         "row": "8"
+        },
+        "_element_width": "auto"
+       },
+       "elements": [
+        {
+         "id": "47a798a",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p><span style='color:#82FF1F'>+250</span> /</p>",
+          "text_color": "#82FF1F",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "5c6d8d1",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>lançamentos</p>",
+          "text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5b93588",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "20",
+     "bottom": "120",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#111111"
+   },
+   "elements": [
+    {
+     "id": "abcbf8f",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "flex_align_items": "flex-start",
+      "flex_gap": {
+       "unit": "px",
+       "size": 30,
+       "column": "30",
+       "row": "30"
+      },
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1320,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "242e5c3",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_align_items": "center",
+        "flex_gap": {
+         "unit": "px",
+         "size": 10,
+         "column": "10",
+         "row": "10"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "94e2273",
+         "elType": "widget",
+         "settings": {
+          "editor": "<span></span>",
+          "background_color": "#82FF1F",
+          "border_radius": {
+           "unit": "px",
+           "top": "50",
+           "right": "50",
+           "bottom": "50",
+           "left": "50",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "height": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "_element_width": "initial"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "c4c3ab5",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>{01} — Projetos em destaque</p>",
+          "text_color": "#FFFFFF99",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "03a6507",
+       "elType": "widget",
+       "settings": {
+        "title": "Misturo <span style=\"color:#D5FF40\">criatividade</span> com resultado.",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -2,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "84c6d1a",
+       "elType": "widget",
+       "settings": {
+        "text": "Vamos trabalhar juntos",
+        "link": {
+         "url": "#contato",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "background_color": "#82FF1F",
+        "button_text_color": "#2F2F2F",
+        "border_radius": {
+         "unit": "px",
+         "top": "35",
+         "right": "35",
+         "bottom": "35",
+         "left": "35",
+         "isLinked": true
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "26",
+         "bottom": "16",
+         "left": "26",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -0.5,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "98821cd",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "row",
+    "flex_justify_content": "center",
+    "background_background": "classic",
+    "background_color": "#111111",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "20",
+     "bottom": "120",
+     "left": "20",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "bc7e791",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_wrap": "wrap",
+      "flex_gap": {
+       "unit": "px",
+       "size": 0,
+       "column": "0",
+       "row": "0"
+      },
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1320,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "746d47f",
+       "elType": "container",
+       "settings": {
+        "background_background": "classic",
+        "background_color": "#111111",
+        "border_radius": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "padding": {
+         "unit": "px",
+         "top": "60",
+         "right": "30",
+         "bottom": "60",
+         "left": "30",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": false
+        },
+        "border_color": "#262626",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "_flex_grow": 1,
+        "link": {
+         "url": "#"
+        }
+       },
+       "elements": [
+        {
+         "id": "d21a83b",
+         "elType": "container",
+         "settings": {
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 20,
+           "column": "20",
+           "row": "20"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          }
+         },
+         "elements": [
+          {
+           "id": "188ad32",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "flex_justify_content": "space-between",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "9fe06ed",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p><span style=\"color:#82FF1F\">&#123;</span> Lançamento <span style=\"color:#82FF1F\">&#125;</span></p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 17,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "d00bb52",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>31/05/2024</p>",
+              "text_color": "#999999",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 17,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "f423045",
+           "elType": "widget",
+           "settings": {
+            "title": "Comunidade Carol Cantelli",
+            "header_size": "h3",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 30,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.2,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -1,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "ceaa7cc",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>Identidade Visual e Landing Page</p>",
+            "text_color": "#FFFFFF99",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "600"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "6c847b3",
+       "elType": "container",
+       "settings": {
+        "background_background": "classic",
+        "background_color": "#111111",
+        "border_radius": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "padding": {
+         "unit": "px",
+         "top": "60",
+         "right": "30",
+         "bottom": "60",
+         "left": "30",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": false
+        },
+        "border_color": "#262626",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "_flex_grow": 1,
+        "link": {
+         "url": "#"
+        }
+       },
+       "elements": [
+        {
+         "id": "ccfb123",
+         "elType": "container",
+         "settings": {
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 20,
+           "column": "20",
+           "row": "20"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          }
+         },
+         "elements": [
+          {
+           "id": "ac09893",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "flex_justify_content": "space-between",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "3ef3ed0",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p><span style=\"color:#82FF1F\">&#123;</span> Lançamento <span style=\"color:#82FF1F\">&#125;</span></p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 17,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "8da3cb8",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>08/08/2024</p>",
+              "text_color": "#999999",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 17,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "72e2442",
+           "elType": "widget",
+           "settings": {
+            "title": "Stella Sadério",
+            "header_size": "h3",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 30,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.2,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -1,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "66f61db",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>Identidade Visual e Landing Page</p>",
+            "text_color": "#FFFFFF99",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "600"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "e239150",
+       "elType": "container",
+       "settings": {
+        "background_background": "classic",
+        "background_color": "#111111",
+        "border_radius": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "padding": {
+         "unit": "px",
+         "top": "60",
+         "right": "30",
+         "bottom": "60",
+         "left": "30",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": false
+        },
+        "border_color": "#262626",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "_flex_grow": 1,
+        "link": {
+         "url": "#"
+        }
+       },
+       "elements": [
+        {
+         "id": "bcf7aaf",
+         "elType": "container",
+         "settings": {
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 20,
+           "column": "20",
+           "row": "20"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          }
+         },
+         "elements": [
+          {
+           "id": "8f708e4",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "flex_justify_content": "space-between",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "eaa223e",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p><span style=\"color:#82FF1F\">&#123;</span> Identidade Visual <span style=\"color:#82FF1F\">&#125;</span></p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 17,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "417ee12",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>14/11/2025</p>",
+              "text_color": "#999999",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 17,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "3f45a88",
+           "elType": "widget",
+           "settings": {
+            "title": "Orayon. O elo entre o humano e a IA",
+            "header_size": "h3",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 30,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.2,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -1,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "af47710",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>Identidade Visual</p>",
+            "text_color": "#FFFFFF99",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "600"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "77ab0e6",
+       "elType": "container",
+       "settings": {
+        "background_background": "classic",
+        "background_color": "#111111",
+        "border_radius": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "padding": {
+         "unit": "px",
+         "top": "60",
+         "right": "30",
+         "bottom": "60",
+         "left": "30",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": false
+        },
+        "border_color": "#262626",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "_flex_grow": 1,
+        "link": {
+         "url": "#"
+        }
+       },
+       "elements": [
+        {
+         "id": "8b30c72",
+         "elType": "container",
+         "settings": {
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 20,
+           "column": "20",
+           "row": "20"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          }
+         },
+         "elements": [
+          {
+           "id": "1f19a71",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "flex_justify_content": "space-between",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "7b2530f",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p><span style=\"color:#82FF1F\">&#123;</span> Identidade Visual <span style=\"color:#82FF1F\">&#125;</span></p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 17,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "235c3e2",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>01/12/2025</p>",
+              "text_color": "#999999",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 17,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "2dd9ea3",
+           "elType": "widget",
+           "settings": {
+            "title": "A Next.ia cria sistemas que trabalham por você.",
+            "header_size": "h3",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 30,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.2,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -1,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "94d19eb",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>Identidade Visual</p>",
+            "text_color": "#FFFFFF99",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "600"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "44f86aa",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "row",
+    "flex_justify_content": "center",
+    "background_background": "classic",
+    "background_color": "#F8F8F8",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "20",
+     "bottom": "120",
+     "left": "20",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "d55945d",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_gap": {
+       "unit": "px",
+       "size": 50,
+       "column": "50",
+       "row": "50"
+      },
+      "flex_align_items": "flex-start",
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1320,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "986da76",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 24,
+         "column": "24",
+         "row": "24"
+        },
+        "_flex_grow": 1,
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "6d4e762",
+         "elType": "container",
+         "settings": {
+          "flex_direction": "row",
+          "flex_align_items": "center",
+          "flex_gap": {
+           "unit": "px",
+           "size": 10,
+           "column": "10",
+           "row": "10"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          }
+         },
+         "elements": [
+          {
+           "id": "e326c47",
+           "elType": "widget",
+           "settings": {
+            "editor": "<span></span>",
+            "background_color": "#82FF1F",
+            "border_radius": {
+             "unit": "px",
+             "top": "50",
+             "right": "50",
+             "bottom": "50",
+             "left": "50",
+             "isLinked": true
+            },
+            "width": {
+             "unit": "px",
+             "size": 10,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 10,
+             "sizes": []
+            },
+            "_element_width": "initial"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "8102860",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>{02} — Ferramentas e Habilidades</p>",
+            "text_color": "#2F2F2F80",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_weight": "600",
+            "_element_width": "auto"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "75bf869",
+         "elType": "widget",
+         "settings": {
+          "title": "Minha caixa criativa",
+          "header_size": "h2",
+          "title_color": "#2F2F2F",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 90,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.1,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -3,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "2b2e91a",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 24,
+         "column": "24",
+         "row": "24"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "max_width": {
+         "unit": "px",
+         "size": 600,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "306d9a3",
+         "elType": "container",
+         "settings": {
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "34",
+           "bottom": "34",
+           "left": "34",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#EAEAEA",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_grow": 1
+         },
+         "elements": [
+          {
+           "id": "1ed6f0d",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 14,
+             "column": "14",
+             "row": "14"
+            },
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "9fa5d20",
+             "elType": "widget",
+             "settings": {
+              "title": "Figma",
+              "header_size": "h3",
+              "title_color": "#2F2F2F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -1,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "heading"
+            },
+            {
+             "id": "640784a",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Onde o conceito ganha forma. Da identidade visual ao design de páginas e criativos.</p>",
+              "text_color": "#2F2F2F80",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_weight": "500",
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.4,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "890a144",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>90%</p>",
+              "text_color": "#2F2F2F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 13,
+               "sizes": []
+              },
+              "typography_font_weight": "700"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "cb99061",
+             "elType": "container",
+             "settings": {
+              "background_background": "classic",
+              "background_color": "#E4E4E4",
+              "height": {
+               "unit": "px",
+               "size": 8,
+               "sizes": []
+              },
+              "border_radius": {
+               "unit": "px",
+               "top": "10",
+               "right": "10",
+               "bottom": "10",
+               "left": "10",
+               "isLinked": true
+              },
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "padding": {
+               "unit": "px",
+               "top": "0",
+               "right": "0",
+               "bottom": "0",
+               "left": "0",
+               "isLinked": false
+              }
+             },
+             "elements": [
+              {
+               "id": "8fb94a0",
+               "elType": "container",
+               "settings": {
+                "background_background": "classic",
+                "background_color": "#82FF1F",
+                "height": {
+                 "unit": "px",
+                 "size": 8,
+                 "sizes": []
+                },
+                "border_radius": {
+                 "unit": "px",
+                 "top": "10",
+                 "right": "10",
+                 "bottom": "10",
+                 "left": "10",
+                 "isLinked": true
+                },
+                "width": {
+                 "unit": "%",
+                 "size": 90,
+                 "sizes": []
+                }
+               },
+               "elements": [],
+               "isInner": true
+              }
+             ],
+             "isInner": true
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "a8a5025",
+         "elType": "container",
+         "settings": {
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "34",
+           "bottom": "34",
+           "left": "34",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#EAEAEA",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_grow": 1
+         },
+         "elements": [
+          {
+           "id": "2c85f56",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 14,
+             "column": "14",
+             "row": "14"
+            },
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "2b43d5a",
+             "elType": "widget",
+             "settings": {
+              "title": "WordPress / Elementor",
+              "header_size": "h3",
+              "title_color": "#2F2F2F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -1,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "heading"
+            },
+            {
+             "id": "b027963",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Para projetos que exigem flexibilidade e escalabilidade em sites institucionais.</p>",
+              "text_color": "#2F2F2F80",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_weight": "500",
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.4,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "19c65bc",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>70%</p>",
+              "text_color": "#2F2F2F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 13,
+               "sizes": []
+              },
+              "typography_font_weight": "700"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "00ec2ac",
+             "elType": "container",
+             "settings": {
+              "background_background": "classic",
+              "background_color": "#E4E4E4",
+              "height": {
+               "unit": "px",
+               "size": 8,
+               "sizes": []
+              },
+              "border_radius": {
+               "unit": "px",
+               "top": "10",
+               "right": "10",
+               "bottom": "10",
+               "left": "10",
+               "isLinked": true
+              },
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "padding": {
+               "unit": "px",
+               "top": "0",
+               "right": "0",
+               "bottom": "0",
+               "left": "0",
+               "isLinked": false
+              }
+             },
+             "elements": [
+              {
+               "id": "e5ddbf8",
+               "elType": "container",
+               "settings": {
+                "background_background": "classic",
+                "background_color": "#82FF1F",
+                "height": {
+                 "unit": "px",
+                 "size": 8,
+                 "sizes": []
+                },
+                "border_radius": {
+                 "unit": "px",
+                 "top": "10",
+                 "right": "10",
+                 "bottom": "10",
+                 "left": "10",
+                 "isLinked": true
+                },
+                "width": {
+                 "unit": "%",
+                 "size": 70,
+                 "sizes": []
+                }
+               },
+               "elements": [],
+               "isInner": true
+              }
+             ],
+             "isInner": true
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "e3beff6",
+         "elType": "container",
+         "settings": {
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "34",
+           "bottom": "34",
+           "left": "34",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#EAEAEA",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_grow": 1
+         },
+         "elements": [
+          {
+           "id": "51f4300",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 14,
+             "column": "14",
+             "row": "14"
+            },
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "81f9e89",
+             "elType": "widget",
+             "settings": {
+              "title": "Framer",
+              "header_size": "h3",
+              "title_color": "#2F2F2F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -1,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "heading"
+            },
+            {
+             "id": "5a4f73c",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Do design à web sem código. Desenvolvimento de sites e landing pages responsivos.</p>",
+              "text_color": "#2F2F2F80",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_weight": "500",
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.4,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "5a9646d",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>60%</p>",
+              "text_color": "#2F2F2F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 13,
+               "sizes": []
+              },
+              "typography_font_weight": "700"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "85ffd6c",
+             "elType": "container",
+             "settings": {
+              "background_background": "classic",
+              "background_color": "#E4E4E4",
+              "height": {
+               "unit": "px",
+               "size": 8,
+               "sizes": []
+              },
+              "border_radius": {
+               "unit": "px",
+               "top": "10",
+               "right": "10",
+               "bottom": "10",
+               "left": "10",
+               "isLinked": true
+              },
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "padding": {
+               "unit": "px",
+               "top": "0",
+               "right": "0",
+               "bottom": "0",
+               "left": "0",
+               "isLinked": false
+              }
+             },
+             "elements": [
+              {
+               "id": "aa2d033",
+               "elType": "container",
+               "settings": {
+                "background_background": "classic",
+                "background_color": "#82FF1F",
+                "height": {
+                 "unit": "px",
+                 "size": 8,
+                 "sizes": []
+                },
+                "border_radius": {
+                 "unit": "px",
+                 "top": "10",
+                 "right": "10",
+                 "bottom": "10",
+                 "left": "10",
+                 "isLinked": true
+                },
+                "width": {
+                 "unit": "%",
+                 "size": 60,
+                 "sizes": []
+                }
+               },
+               "elements": [],
+               "isInner": true
+              }
+             ],
+             "isInner": true
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "51bfcad",
+         "elType": "container",
+         "settings": {
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "34",
+           "bottom": "34",
+           "left": "34",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#EAEAEA",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_grow": 1
+         },
+         "elements": [
+          {
+           "id": "ee935a6",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 14,
+             "column": "14",
+             "row": "14"
+            },
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "5b1a94d",
+             "elType": "widget",
+             "settings": {
+              "title": "Adobe Photoshop",
+              "header_size": "h3",
+              "title_color": "#2F2F2F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -1,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "heading"
+            },
+            {
+             "id": "9222acb",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Refinamento e finalização de criativos e elementos visuais.</p>",
+              "text_color": "#2F2F2F80",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_weight": "500",
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.4,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "b07ba23",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>60%</p>",
+              "text_color": "#2F2F2F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 13,
+               "sizes": []
+              },
+              "typography_font_weight": "700"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "5199a20",
+             "elType": "container",
+             "settings": {
+              "background_background": "classic",
+              "background_color": "#E4E4E4",
+              "height": {
+               "unit": "px",
+               "size": 8,
+               "sizes": []
+              },
+              "border_radius": {
+               "unit": "px",
+               "top": "10",
+               "right": "10",
+               "bottom": "10",
+               "left": "10",
+               "isLinked": true
+              },
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "padding": {
+               "unit": "px",
+               "top": "0",
+               "right": "0",
+               "bottom": "0",
+               "left": "0",
+               "isLinked": false
+              }
+             },
+             "elements": [
+              {
+               "id": "0c5c88f",
+               "elType": "container",
+               "settings": {
+                "background_background": "classic",
+                "background_color": "#82FF1F",
+                "height": {
+                 "unit": "px",
+                 "size": 8,
+                 "sizes": []
+                },
+                "border_radius": {
+                 "unit": "px",
+                 "top": "10",
+                 "right": "10",
+                 "bottom": "10",
+                 "left": "10",
+                 "isLinked": true
+                },
+                "width": {
+                 "unit": "%",
+                 "size": 60,
+                 "sizes": []
+                }
+               },
+               "elements": [],
+               "isInner": true
+              }
+             ],
+             "isInner": true
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "e6a0644",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "20",
+     "bottom": "120",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#111111"
+   },
+   "elements": [
+    {
+     "id": "6582952",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "flex_align_items": "flex-start",
+      "flex_gap": {
+       "unit": "px",
+       "size": 60,
+       "column": "60",
+       "row": "60"
+      },
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1320,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "f863c96",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_align_items": "center",
+        "flex_gap": {
+         "unit": "px",
+         "size": 10,
+         "column": "10",
+         "row": "10"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "7d38060",
+         "elType": "widget",
+         "settings": {
+          "editor": "<span></span>",
+          "background_color": "#82FF1F",
+          "border_radius": {
+           "unit": "px",
+           "top": "50",
+           "right": "50",
+           "bottom": "50",
+           "left": "50",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "height": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "_element_width": "initial"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "2c66c4d",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>{03} — Processo</p>",
+          "text_color": "#FFFFFF99",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "acb33ea",
+       "elType": "widget",
+       "settings": {
+        "title": "Como funciona:",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 90,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -3,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "3b67907",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Criar algo único exige um processo estruturado, mas sem burocracia. Meu objetivo é tornar tudo claro, colaborativo e eficiente, garantindo que cada detalhe seja alinhado do início ao fim.</p>",
+        "text_color": "#FFFFFF99",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "500",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "max_width": {
+         "unit": "px",
+         "size": 529,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "537dc77",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "4416bf9",
+         "elType": "container",
+         "settings": {
+          "flex_direction": "row",
+          "flex_gap": {
+           "unit": "px",
+           "size": 56,
+           "column": "56",
+           "row": "56"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "padding": {
+           "unit": "px",
+           "top": "40",
+           "right": "0",
+           "bottom": "40",
+           "left": "0",
+           "isLinked": false
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "border_color": "#FFFFFF1A"
+         },
+         "elements": [
+          {
+           "id": "442afac",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "_flex_grow": 0,
+            "_element_width": "auto"
+           },
+           "elements": [
+            {
+             "id": "14cee0c",
+             "elType": "widget",
+             "settings": {
+              "text": "Descoberta",
+              "link": {
+               "url": "#",
+               "is_external": "",
+               "nofollow": ""
+              },
+              "background_color": "rgba(255,255,255,0)",
+              "button_text_color": "#FFFFFF",
+              "border_radius": {
+               "unit": "px",
+               "top": "27",
+               "right": "27",
+               "bottom": "27",
+               "left": "27",
+               "isLinked": true
+              },
+              "text_padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "26",
+               "bottom": "16",
+               "left": "26",
+               "isLinked": false
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -0.5,
+               "sizes": []
+              },
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#FFFFFF33"
+             },
+             "elements": [],
+             "widgetType": "button"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "2576f7d",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 20,
+             "column": "20",
+             "row": "20"
+            },
+            "_flex_grow": 1,
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "ae0dc25",
+             "elType": "container",
+             "settings": {
+              "flex_direction": "row",
+              "flex_gap": {
+               "unit": "px",
+               "size": 2,
+               "column": "2",
+               "row": "2"
+              }
+             },
+             "elements": [
+              {
+               "id": "ae12033",
+               "elType": "widget",
+               "settings": {
+                "editor": "<p>/</p>",
+                "text_color": "#82FF1F",
+                "typography_typography": "custom",
+                "typography_font_family": "Manrope",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 36,
+                 "sizes": []
+                },
+                "typography_font_weight": "700"
+               },
+               "elements": [],
+               "widgetType": "text-editor"
+              },
+              {
+               "id": "1d9799c",
+               "elType": "widget",
+               "settings": {
+                "editor": "<p>01</p>",
+                "text_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Manrope",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 36,
+                 "sizes": []
+                },
+                "typography_font_weight": "700"
+               },
+               "elements": [],
+               "widgetType": "text-editor"
+              }
+             ],
+             "isInner": true
+            },
+            {
+             "id": "2583298",
+             "elType": "widget",
+             "settings": {
+              "title": "Primeiro contato",
+              "header_size": "h3",
+              "title_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 24,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -1,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "heading"
+            },
+            {
+             "id": "435ff7a",
+             "elType": "container",
+             "settings": {
+              "flex_direction": "column",
+              "flex_gap": {
+               "unit": "px",
+               "size": 12,
+               "column": "12",
+               "row": "12"
+              },
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              }
+             },
+             "elements": [
+              {
+               "id": "c08266a",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "f019008",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Entendimento:</strong> Alinhamos expectativas e objetivos do projeto.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              },
+              {
+               "id": "ea63bd5",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "2d866ca",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Canal do Projeto:</strong> Grupo de WhatsApp para informações e suporte 24/7.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              },
+              {
+               "id": "3f9de39",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "bc57c1f",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Definição estratégica:</strong> Planejamento inicial e visão geral do projeto.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              }
+             ],
+             "isInner": true
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "8580aa0",
+         "elType": "container",
+         "settings": {
+          "flex_direction": "row",
+          "flex_gap": {
+           "unit": "px",
+           "size": 56,
+           "column": "56",
+           "row": "56"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "padding": {
+           "unit": "px",
+           "top": "40",
+           "right": "0",
+           "bottom": "40",
+           "left": "0",
+           "isLinked": false
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "border_color": "#FFFFFF1A"
+         },
+         "elements": [
+          {
+           "id": "af48060",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "_flex_grow": 0,
+            "_element_width": "auto"
+           },
+           "elements": [
+            {
+             "id": "2f4ae73",
+             "elType": "widget",
+             "settings": {
+              "text": "Planejamento",
+              "link": {
+               "url": "#",
+               "is_external": "",
+               "nofollow": ""
+              },
+              "background_color": "rgba(255,255,255,0)",
+              "button_text_color": "#FFFFFF",
+              "border_radius": {
+               "unit": "px",
+               "top": "27",
+               "right": "27",
+               "bottom": "27",
+               "left": "27",
+               "isLinked": true
+              },
+              "text_padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "26",
+               "bottom": "16",
+               "left": "26",
+               "isLinked": false
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -0.5,
+               "sizes": []
+              },
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#FFFFFF33"
+             },
+             "elements": [],
+             "widgetType": "button"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "1bf0f80",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 20,
+             "column": "20",
+             "row": "20"
+            },
+            "_flex_grow": 1,
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "d68a358",
+             "elType": "container",
+             "settings": {
+              "flex_direction": "row",
+              "flex_gap": {
+               "unit": "px",
+               "size": 2,
+               "column": "2",
+               "row": "2"
+              }
+             },
+             "elements": [
+              {
+               "id": "7207829",
+               "elType": "widget",
+               "settings": {
+                "editor": "<p>/</p>",
+                "text_color": "#82FF1F",
+                "typography_typography": "custom",
+                "typography_font_family": "Manrope",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 36,
+                 "sizes": []
+                },
+                "typography_font_weight": "700"
+               },
+               "elements": [],
+               "widgetType": "text-editor"
+              },
+              {
+               "id": "1bf9882",
+               "elType": "widget",
+               "settings": {
+                "editor": "<p>02</p>",
+                "text_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Manrope",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 36,
+                 "sizes": []
+                },
+                "typography_font_weight": "700"
+               },
+               "elements": [],
+               "widgetType": "text-editor"
+              }
+             ],
+             "isInner": true
+            },
+            {
+             "id": "6811b9b",
+             "elType": "widget",
+             "settings": {
+              "title": "Briefing e estruturação",
+              "header_size": "h3",
+              "title_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 24,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -1,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "heading"
+            },
+            {
+             "id": "0f742bd",
+             "elType": "container",
+             "settings": {
+              "flex_direction": "column",
+              "flex_gap": {
+               "unit": "px",
+               "size": 12,
+               "column": "12",
+               "row": "12"
+              },
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              }
+             },
+             "elements": [
+              {
+               "id": "22b1bad",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "788228a",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Assinatura do contrato:</strong> Formalizamos tudo para segurança e transparência.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              },
+              {
+               "id": "3870821",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "b8fe78c",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Envio do Briefing:</strong> Coletamos todas as informações essenciais para o projeto.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              },
+              {
+               "id": "b5d57da",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "e47171d",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Direcionamento visual:</strong> Definição de referências e identidade do projeto.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              }
+             ],
+             "isInner": true
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "ce3ece6",
+         "elType": "container",
+         "settings": {
+          "flex_direction": "row",
+          "flex_gap": {
+           "unit": "px",
+           "size": 56,
+           "column": "56",
+           "row": "56"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "padding": {
+           "unit": "px",
+           "top": "40",
+           "right": "0",
+           "bottom": "40",
+           "left": "0",
+           "isLinked": false
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "border_color": "#FFFFFF1A"
+         },
+         "elements": [
+          {
+           "id": "162d378",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "_flex_grow": 0,
+            "_element_width": "auto"
+           },
+           "elements": [
+            {
+             "id": "8515fe4",
+             "elType": "widget",
+             "settings": {
+              "text": "Desenvolvimento",
+              "link": {
+               "url": "#",
+               "is_external": "",
+               "nofollow": ""
+              },
+              "background_color": "rgba(255,255,255,0)",
+              "button_text_color": "#FFFFFF",
+              "border_radius": {
+               "unit": "px",
+               "top": "27",
+               "right": "27",
+               "bottom": "27",
+               "left": "27",
+               "isLinked": true
+              },
+              "text_padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "26",
+               "bottom": "16",
+               "left": "26",
+               "isLinked": false
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -0.5,
+               "sizes": []
+              },
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#FFFFFF33"
+             },
+             "elements": [],
+             "widgetType": "button"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "99d1667",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 20,
+             "column": "20",
+             "row": "20"
+            },
+            "_flex_grow": 1,
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "b01902e",
+             "elType": "container",
+             "settings": {
+              "flex_direction": "row",
+              "flex_gap": {
+               "unit": "px",
+               "size": 2,
+               "column": "2",
+               "row": "2"
+              }
+             },
+             "elements": [
+              {
+               "id": "d8bd58e",
+               "elType": "widget",
+               "settings": {
+                "editor": "<p>/</p>",
+                "text_color": "#82FF1F",
+                "typography_typography": "custom",
+                "typography_font_family": "Manrope",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 36,
+                 "sizes": []
+                },
+                "typography_font_weight": "700"
+               },
+               "elements": [],
+               "widgetType": "text-editor"
+              },
+              {
+               "id": "cded981",
+               "elType": "widget",
+               "settings": {
+                "editor": "<p>03</p>",
+                "text_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Manrope",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 36,
+                 "sizes": []
+                },
+                "typography_font_weight": "700"
+               },
+               "elements": [],
+               "widgetType": "text-editor"
+              }
+             ],
+             "isInner": true
+            },
+            {
+             "id": "dc8c72b",
+             "elType": "widget",
+             "settings": {
+              "title": "Criação e ajustes",
+              "header_size": "h3",
+              "title_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 24,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -1,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "heading"
+            },
+            {
+             "id": "b5ff24d",
+             "elType": "container",
+             "settings": {
+              "flex_direction": "column",
+              "flex_gap": {
+               "unit": "px",
+               "size": 12,
+               "column": "12",
+               "row": "12"
+              },
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              }
+             },
+             "elements": [
+              {
+               "id": "616bd7e",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "9e600c5",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Execução do design:</strong> Desenvolvimento do projeto com base no briefing aprovado.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              },
+              {
+               "id": "d2fecbf",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "736ed73",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Apresentação e revisões:</strong> Feedback para aprovação ou ajustes e refinamentos.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              },
+              {
+               "id": "801d880",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "3270619",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Programação da página:</strong> Implementação no Elementor ou Framer.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              }
+             ],
+             "isInner": true
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "ed393cd",
+         "elType": "container",
+         "settings": {
+          "flex_direction": "row",
+          "flex_gap": {
+           "unit": "px",
+           "size": 56,
+           "column": "56",
+           "row": "56"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "padding": {
+           "unit": "px",
+           "top": "40",
+           "right": "0",
+           "bottom": "40",
+           "left": "0",
+           "isLinked": false
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "border_color": "#FFFFFF1A"
+         },
+         "elements": [
+          {
+           "id": "ed8ee76",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "_flex_grow": 0,
+            "_element_width": "auto"
+           },
+           "elements": [
+            {
+             "id": "5e52378",
+             "elType": "widget",
+             "settings": {
+              "text": "Entrega",
+              "link": {
+               "url": "#",
+               "is_external": "",
+               "nofollow": ""
+              },
+              "background_color": "rgba(255,255,255,0)",
+              "button_text_color": "#FFFFFF",
+              "border_radius": {
+               "unit": "px",
+               "top": "27",
+               "right": "27",
+               "bottom": "27",
+               "left": "27",
+               "isLinked": true
+              },
+              "text_padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "26",
+               "bottom": "16",
+               "left": "26",
+               "isLinked": false
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -0.5,
+               "sizes": []
+              },
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#FFFFFF33"
+             },
+             "elements": [],
+             "widgetType": "button"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "1002c1b",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 20,
+             "column": "20",
+             "row": "20"
+            },
+            "_flex_grow": 1,
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "eec33ff",
+             "elType": "container",
+             "settings": {
+              "flex_direction": "row",
+              "flex_gap": {
+               "unit": "px",
+               "size": 2,
+               "column": "2",
+               "row": "2"
+              }
+             },
+             "elements": [
+              {
+               "id": "77b8218",
+               "elType": "widget",
+               "settings": {
+                "editor": "<p>/</p>",
+                "text_color": "#82FF1F",
+                "typography_typography": "custom",
+                "typography_font_family": "Manrope",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 36,
+                 "sizes": []
+                },
+                "typography_font_weight": "700"
+               },
+               "elements": [],
+               "widgetType": "text-editor"
+              },
+              {
+               "id": "bb50b72",
+               "elType": "widget",
+               "settings": {
+                "editor": "<p>04</p>",
+                "text_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Manrope",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 36,
+                 "sizes": []
+                },
+                "typography_font_weight": "700"
+               },
+               "elements": [],
+               "widgetType": "text-editor"
+              }
+             ],
+             "isInner": true
+            },
+            {
+             "id": "d26efd1",
+             "elType": "widget",
+             "settings": {
+              "title": "Projeto finalizado e pronto para uso",
+              "header_size": "h3",
+              "title_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 24,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": -1,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "heading"
+            },
+            {
+             "id": "fc01c68",
+             "elType": "container",
+             "settings": {
+              "flex_direction": "column",
+              "flex_gap": {
+               "unit": "px",
+               "size": 12,
+               "column": "12",
+               "row": "12"
+              },
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              }
+             },
+             "elements": [
+              {
+               "id": "a2c91f0",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "088d7f8",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Entrega da página:</strong> O site ou landing page finalizado, publicado e testado.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              },
+              {
+               "id": "728bf4d",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "d1f0378",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Identidade visual:</strong> Logotipo, paleta de cores e elementos visuais organizados.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              },
+              {
+               "id": "eb64679",
+               "elType": "container",
+               "settings": {
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                }
+               },
+               "elements": [
+                {
+                 "id": "4d0fbf0",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p><strong>Projeto de lançamento:</strong> Criativos, materiais gráficos e todas as peças necessárias.</p>",
+                  "text_color": "#FFFFFF99",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Manrope",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 15,
+                   "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.4,
+                   "sizes": []
+                  },
+                  "_element_width": "initial"
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                }
+               ],
+               "isInner": true
+              }
+             ],
+             "isInner": true
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "879b284",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+         "unit": "px",
+         "size": 24,
+         "column": "24",
+         "row": "24"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "c46143e",
+         "elType": "container",
+         "settings": {
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "30",
+           "right": "30",
+           "bottom": "30",
+           "left": "30",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E0E0E0",
+          "flex_direction": "column",
+          "flex_justify_content": "space-between",
+          "min_height": {
+           "unit": "px",
+           "size": 220,
+           "sizes": []
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_grow": 1
+         },
+         "elements": [
+          {
+           "id": "9629102",
+           "elType": "widget",
+           "settings": {
+            "title": "Experts",
+            "header_size": "h3",
+            "title_color": "#2F2F2F",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 64,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -2,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "c3eb569",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_align_items": "flex-end",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "3b910fd",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Grandes players do mercado</p>",
+              "text_color": "#2F2F2F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 20,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "align": "right",
+              "_element_width": "initial"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "a333e98",
+         "elType": "container",
+         "settings": {
+          "background_background": "classic",
+          "background_color": "#1A1A1A",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "30",
+           "right": "30",
+           "bottom": "30",
+           "left": "30",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#313131",
+          "flex_direction": "column",
+          "flex_justify_content": "space-between",
+          "min_height": {
+           "unit": "px",
+           "size": 220,
+           "sizes": []
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_grow": 1
+         },
+         "elements": [
+          {
+           "id": "a49de8d",
+           "elType": "widget",
+           "settings": {
+            "title": "+5",
+            "header_size": "h3",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 64,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -2,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "98d3d76",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_align_items": "flex-end",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "061b67b",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Anos de experiência</p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 20,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "align": "right",
+              "_element_width": "initial"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "8702532",
+         "elType": "container",
+         "settings": {
+          "background_background": "classic",
+          "background_color": "#82FF1F",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "30",
+           "right": "30",
+           "bottom": "30",
+           "left": "30",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#00000000",
+          "flex_direction": "column",
+          "flex_justify_content": "space-between",
+          "min_height": {
+           "unit": "px",
+           "size": 220,
+           "sizes": []
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_grow": 1
+         },
+         "elements": [
+          {
+           "id": "e919491",
+           "elType": "widget",
+           "settings": {
+            "title": "+250",
+            "header_size": "h3",
+            "title_color": "#2F2F2F",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 64,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -2,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "d400199",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column",
+            "flex_align_items": "flex-end",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "ca4954f",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Lançamentos realizados</p>",
+              "text_color": "#2F2F2F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 20,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "align": "right",
+              "_element_width": "initial"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "cca1de9",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "100",
+     "right": "20",
+     "bottom": "100",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#111111"
+   },
+   "elements": [
+    {
+     "id": "5e1159e",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "flex_align_items": "center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 40,
+       "column": "40",
+       "row": "40"
+      },
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1320,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "5c53825",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_align_items": "center",
+        "flex_gap": {
+         "unit": "px",
+         "size": 10,
+         "column": "10",
+         "row": "10"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "9b694dd",
+         "elType": "widget",
+         "settings": {
+          "editor": "<span></span>",
+          "background_color": "#82FF1F",
+          "border_radius": {
+           "unit": "px",
+           "top": "50",
+           "right": "50",
+           "bottom": "50",
+           "left": "50",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "height": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "_element_width": "initial"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "6cbf128",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>{04} — Depoimentos</p>",
+          "text_color": "#FFFFFF99",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "63d0f9e",
+       "elType": "widget",
+       "settings": {
+        "title": "Não acredite apenas na minha palavra",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 56,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -2,
+         "sizes": []
+        },
+        "align": "center"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "627e7a3",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+         "unit": "px",
+         "size": 24,
+         "column": "24",
+         "row": "24"
+        },
+        "flex_align_items": "stretch",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "max_width": {
+         "unit": "px",
+         "size": 1320,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "4ca137b",
+         "elType": "container",
+         "settings": {
+          "background_background": "classic",
+          "background_color": "#121212",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "34",
+           "bottom": "34",
+           "left": "34",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#FFFFFF1A",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 20,
+           "column": "20",
+           "row": "20"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_grow": 1
+         },
+         "elements": [
+          {
+           "id": "a2e735a",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "flex_align_items": "center",
+            "flex_gap": {
+             "unit": "px",
+             "size": 8,
+             "column": "8",
+             "row": "8"
+            }
+           },
+           "elements": [
+            {
+             "id": "d653281",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>5.0 <span>/ 5</span></p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "4dd7b97",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>★★★★★</p>",
+              "text_color": "#82FF1F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_font_weight": "500",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "e2ecdd2",
+           "elType": "widget",
+           "settings": {
+            "title": "Trabalhei com o Thiago no meu último lançamento (6 em 1). Precisamos substituir às pressas outro designer e ele atendeu todas as demandas, fez reuniões de alinhamento e construiu a campanha. Foi bastante parceiro!",
+            "header_size": "h3",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.35,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -1,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "136754e",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column"
+           },
+           "elements": [
+            {
+             "id": "800684e",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Gabi Pazos</p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "initial"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "4a239dd",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>@gabipazos</p>",
+              "text_color": "#FFFFFF99",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_weight": "500",
+              "_element_width": "initial"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "d706359",
+         "elType": "container",
+         "settings": {
+          "background_background": "classic",
+          "background_color": "#121212",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "34",
+           "bottom": "34",
+           "left": "34",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#FFFFFF1A",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 20,
+           "column": "20",
+           "row": "20"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_grow": 1
+         },
+         "elements": [
+          {
+           "id": "f44a069",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "flex_align_items": "center",
+            "flex_gap": {
+             "unit": "px",
+             "size": 8,
+             "column": "8",
+             "row": "8"
+            }
+           },
+           "elements": [
+            {
+             "id": "f6befc1",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>5.0 <span>/ 5</span></p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "f79e09b",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>★★★★★</p>",
+              "text_color": "#82FF1F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_font_weight": "500",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "673e378",
+           "elType": "widget",
+           "settings": {
+            "title": "Um designer completo! Extremamente criativo, responsável e solícito. Procurei muito e não podia ter feito escolha melhor. Recomendo de olhos fechados.",
+            "header_size": "h3",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.35,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -1,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "7cd0ec7",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column"
+           },
+           "elements": [
+            {
+             "id": "74cfca1",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Bruno Damásio</p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "initial"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "b6b1b9d",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>@psicometriaonline</p>",
+              "text_color": "#FFFFFF99",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_weight": "500",
+              "_element_width": "initial"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "a9b2057",
+         "elType": "container",
+         "settings": {
+          "background_background": "classic",
+          "background_color": "#121212",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "34",
+           "bottom": "34",
+           "left": "34",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#FFFFFF1A",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 20,
+           "column": "20",
+           "row": "20"
+          },
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_grow": 1
+         },
+         "elements": [
+          {
+           "id": "9188cd3",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "row",
+            "flex_align_items": "center",
+            "flex_gap": {
+             "unit": "px",
+             "size": 8,
+             "column": "8",
+             "row": "8"
+            }
+           },
+           "elements": [
+            {
+             "id": "ce5d551",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>5.0 <span>/ 5</span></p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "982ade7",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>★★★★★</p>",
+              "text_color": "#82FF1F",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_font_weight": "500",
+              "_element_width": "auto"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "de7dc44",
+           "elType": "widget",
+           "settings": {
+            "title": "Thiago é sinônimo de entrega surreal, simplesmente impecável. Profissional extremamente competente, já fechei inúmeros trabalhos com ele. Recomendo muito.",
+            "header_size": "h3",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Manrope",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.35,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -1,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "c39292e",
+           "elType": "container",
+           "settings": {
+            "flex_direction": "column"
+           },
+           "elements": [
+            {
+             "id": "4ecf945",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Stella Sadério</p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_width": "initial"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "1a443bb",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>@stellasaderio</p>",
+              "text_color": "#FFFFFF99",
+              "typography_typography": "custom",
+              "typography_font_family": "Manrope",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_weight": "500",
+              "_element_width": "initial"
+             },
+             "elements": [],
+             "widgetType": "text-editor"
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "2b1ff71",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "20",
+     "bottom": "120",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "222c278",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "flex_align_items": "flex-start",
+      "flex_gap": {
+       "unit": "px",
+       "size": 40,
+       "column": "40",
+       "row": "40"
+      },
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "3481690",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_align_items": "center",
+        "flex_gap": {
+         "unit": "px",
+         "size": 10,
+         "column": "10",
+         "row": "10"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "b8b220e",
+         "elType": "widget",
+         "settings": {
+          "editor": "<span></span>",
+          "background_color": "#82FF1F",
+          "border_radius": {
+           "unit": "px",
+           "top": "50",
+           "right": "50",
+           "bottom": "50",
+           "left": "50",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "height": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "_element_width": "initial"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "515d4a9",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>{05} — FAQ</p>",
+          "text_color": "#2F2F2F80",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "a79dbc2",
+       "elType": "widget",
+       "settings": {
+        "title": "Tem dúvidas?",
+        "header_size": "h2",
+        "title_color": "#2F2F2F",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 90,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -3,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "1d1bfe5",
+       "elType": "widget",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "39e7565",
+          "tab_title": "01/ Qual é o prazo médio para entrega de um projeto?",
+          "tab_content": "<p>O prazo depende do projeto. Identidades visuais podem levar entre 7 e 14 dias, enquanto websites e landing pages variam entre 2 e 7 dias. No primeiro contato, definimos um cronograma claro.</p>"
+         },
+         {
+          "_id": "1c9e4e3",
+          "tab_title": "02/ Como funciona o pagamento?",
+          "tab_content": "<p>O pagamento pode ser feito via Pix ou transferência, à vista ou 50% na assinatura do contrato e 50% na entrega. O projeto é iniciado após o pagamento e a assinatura do contrato.</p>"
+         },
+         {
+          "_id": "9352e84",
+          "tab_title": "03/ Entrega sites em WordPress, Elementor ou Framer?",
+          "tab_content": "<p>Sim! Desenvolvo websites e landing pages no Framer e no Elementor, escolhendo a melhor ferramenta conforme a necessidade do projeto.</p>"
+         },
+         {
+          "_id": "e926f49",
+          "tab_title": "04/ Quantas rodadas de revisão estão incluídas?",
+          "tab_content": "<p>O número de revisões varia conforme o serviço, mas com um briefing bem respondido são necessárias poucas rodadas. Garanto que o projeto fique 100% alinhado às suas expectativas.</p>"
+         },
+         {
+          "_id": "4877264",
+          "tab_title": "05/ Como funciona o suporte após a entrega?",
+          "tab_content": "<p>Ofereço 7 dias de suporte gratuito para ajustes técnicos simples. Para manutenção contínua, podemos discutir um plano de suporte mensal.</p>"
+         },
+         {
+          "_id": "8194f92",
+          "tab_title": "06/ Trabalha apenas como freelancer ou também em contratos mensais?",
+          "tab_content": "<p>Atuo principalmente como freelancer, mas para clientes que precisam de design recorrente podemos estruturar um contrato mensal com entregas contínuas e suporte dedicado.</p>"
+         }
+        ],
+        "title_color": "#2F2F2F",
+        "tab_active_color": "#2F2F2F",
+        "content_color": "#2F2F2F80",
+        "title_typography_typography": "custom",
+        "title_typography_font_family": "Manrope",
+        "title_typography_font_size": {
+         "unit": "px",
+         "size": 20,
+         "sizes": []
+        },
+        "title_typography_font_weight": "600",
+        "title_typography_letter_spacing": {
+         "unit": "px",
+         "size": -1,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "accordion"
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "30434ca",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "20",
+     "bottom": "120",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#F8F8F8"
+   },
+   "elements": [
+    {
+     "id": "e80e3c2",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "flex_align_items": "flex-start",
+      "flex_gap": {
+       "unit": "px",
+       "size": 40,
+       "column": "40",
+       "row": "40"
+      },
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1320,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "8d20230",
+       "elType": "container",
+       "settings": {
+        "flex_direction": "row",
+        "flex_align_items": "center",
+        "flex_gap": {
+         "unit": "px",
+         "size": 10,
+         "column": "10",
+         "row": "10"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "25674f7",
+         "elType": "widget",
+         "settings": {
+          "editor": "<span></span>",
+          "background_color": "#82FF1F",
+          "border_radius": {
+           "unit": "px",
+           "top": "50",
+           "right": "50",
+           "bottom": "50",
+           "left": "50",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "height": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "_element_width": "initial"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "da43132",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>{06} — Contato</p>",
+          "text_color": "#2F2F2F80",
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "_element_width": "auto"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "40ee546",
+       "elType": "widget",
+       "settings": {
+        "title": "Estou em toda internet",
+        "header_size": "h2",
+        "title_color": "#2F2F2F",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 90,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -3,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "0b4b48a",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+         "unit": "px",
+         "size": 18,
+         "column": "18",
+         "row": "18"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "max_width": {
+         "unit": "px",
+         "size": 1320,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "1014c68",
+         "elType": "widget",
+         "settings": {
+          "text": "Instagram",
+          "link": {
+           "url": "https://www.instagram.com/thiago.medeirosf",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "background_color": "#FFFFFF",
+          "button_text_color": "#2F2F2F",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "16",
+           "right": "26",
+           "bottom": "16",
+           "left": "26",
+           "isLinked": false
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -0.5,
+           "sizes": []
+          },
+          "_flex_grow": 1,
+          "_element_width": "initial",
+          "align": "center"
+         },
+         "elements": [],
+         "widgetType": "button"
+        },
+        {
+         "id": "fdbe2c9",
+         "elType": "widget",
+         "settings": {
+          "text": "Behance",
+          "link": {
+           "url": "https://www.behance.net/thiago_medeiros",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "background_color": "#FFFFFF",
+          "button_text_color": "#2F2F2F",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "16",
+           "right": "26",
+           "bottom": "16",
+           "left": "26",
+           "isLinked": false
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -0.5,
+           "sizes": []
+          },
+          "_flex_grow": 1,
+          "_element_width": "initial",
+          "align": "center"
+         },
+         "elements": [],
+         "widgetType": "button"
+        },
+        {
+         "id": "c78e5ec",
+         "elType": "widget",
+         "settings": {
+          "text": "Entre em contato",
+          "link": {
+           "url": "#contato",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "background_color": "#82FF1F",
+          "button_text_color": "#2F2F2F",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "16",
+           "right": "26",
+           "bottom": "16",
+           "left": "26",
+           "isLinked": false
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Manrope",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -0.5,
+           "sizes": []
+          },
+          "_flex_grow": 1,
+          "_element_width": "initial",
+          "align": "center"
+         },
+         "elements": [],
+         "widgetType": "button"
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "ba4e09f",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "20",
+     "bottom": "120",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#111111"
+   },
+   "elements": [
+    {
+     "id": "2f18ddb",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "flex_align_items": "flex-start",
+      "flex_gap": {
+       "unit": "px",
+       "size": 30,
+       "column": "30",
+       "row": "30"
+      },
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "max_width": {
+       "unit": "px",
+       "size": 1320,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "f524796",
+       "elType": "widget",
+       "settings": {
+        "title": "Vamos criar algo <span style=\"color:#D5FF40\">extraordinário</span> juntos<span style=\"color:#82FF1F\">.</span>",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 90,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.0,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -4,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "40d8728",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p><strong>Vamos fazer isso acontecer.</strong></p>",
+        "text_color": "#FFFFFF99",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "24b85bd",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p><a href=\"mailto:contato@thiagodesigner.com\" style=\"color:#fff\">contato<span style=\"color:#82FF1F\">@</span>thiagodesigner.com</a></p>",
+        "text_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -1,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "5ad53ad",
+       "elType": "widget",
+       "settings": {
+        "text": "Me chame no WhatsApp",
+        "link": {
+         "url": "https://wa.me/5528999072252",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "background_color": "#82FF1F",
+        "button_text_color": "#2F2F2F",
+        "border_radius": {
+         "unit": "px",
+         "top": "35",
+         "right": "35",
+         "bottom": "35",
+         "left": "35",
+         "isLinked": true
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "26",
+         "bottom": "16",
+         "left": "26",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -0.5,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "button"
+      },
+      {
+       "id": "b11855a",
+       "elType": "widget",
+       "settings": {
+        "color": "#FFFFFF1A",
+        "weight": {
+         "unit": "px",
+         "size": 1,
+         "sizes": []
+        },
+        "gap": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "divider"
+      },
+      {
+       "id": "d70b817",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Medeiros Designer | © Copyright 2025. CNPJ: 51.083.140/0001-01</p>",
+        "text_color": "#FFFFFF99",
+        "typography_typography": "custom",
+        "typography_font_family": "Manrope",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "typography_font_weight": "600"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "background_background": "classic",
+  "background_color": "#F8F8F8"
+ },
+ "version": "0.4",
+ "title": "Thiago Medeiros | Web Designer",
+ "type": "page"
+}

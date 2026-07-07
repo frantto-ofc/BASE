@@ -1,5 +1,10 @@
 # Thiago Medeiros — Template Elementor (JSON)
 
+> 💰 **Novo:** [`gestao-financeira/`](gestao-financeira/) — sistema de gestão
+> financeira para designers e estúdios (dashboard, clientes e lançamentos).
+> Basta abrir `gestao-financeira/index.html` no navegador. Veja o
+> [README do sistema](gestao-financeira/README.md).
+
 Recriação do site (export do Framer) como um **template de página do Elementor**, montado com
 **Containers (Flexbox) + Widgets nativos** — tudo editável direto no editor, sem código.
 
